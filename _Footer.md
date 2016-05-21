@@ -1,0 +1,1 @@
+[**Download**](https://github.com/lordmulder/mediainfo-gui/releases/latest)
