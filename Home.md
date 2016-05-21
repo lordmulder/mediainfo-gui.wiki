@@ -1,1 +1,1 @@
-![MediaInfoXP](http://i.imgur.com/cboQYGm.png)
+![MediaInfoXP](http://i.imgur.com/amu0GFw.png)
